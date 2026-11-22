@@ -28,8 +28,8 @@ window.FEATURES = [
    },
    {
     "c": "/unban",
-    "a": "user_id, reason?",
-    "d": "Unban a user by their ID"
+    "a": "user_id?, reason?, all?",
+    "d": "Unban a user by ID, or everyone at once with all:true (admins, asks to confirm)"
    },
    {
     "c": "/timeout",
@@ -58,8 +58,8 @@ window.FEATURES = [
    },
    {
     "c": "/modlogs",
-    "a": "user, page?, add_note?",
-    "d": "A member's full moderation history (warns, bans, timeouts, notes)"
+    "a": "user?, case?, page?, add_note?",
+    "d": "A member's history, one case by number, or the latest cases of the whole server"
    },
    {
     "c": "/purge",
@@ -1025,6 +1025,16 @@ window.FEATURES = [
     "c": "/channel show",
     "a": "channel?",
     "d": "Show a hidden channel again"
+   },
+   {
+    "c": "/channel maintenance",
+    "a": "action, channel?, message?",
+    "d": "Hide the server except the channels you keep and show a #maintenance channel. Off puts everything back (admin)"
+   },
+   {
+    "c": "/channel mediaonly",
+    "a": "action, channel?",
+    "d": "A channel where only pictures, videos and files are allowed"
    }
   ]
  },
@@ -1237,6 +1247,26 @@ window.FEATURES = [
     "c": "/rolepanel",
     "a": "title, role1, role2?, role3?, role4?, role5?, role6?, role7?, role8?, role9?, role10?, description?, style?, color?, single?, emoji1?, emoji2?, emoji3?, emoji4?, emoji5?, emoji6?, emoji7?, emoji8?, emoji9?, emoji10?",
     "d": "Post a panel where members pick their own roles (buttons or dropdown)"
+   },
+   {
+    "c": "/setup access extraowner",
+    "a": "action?, user?",
+    "d": "Trusted people who count as the owner for antinuke (real owner only)"
+   },
+   {
+    "c": "/setup access adminrole",
+    "a": "action?, role?",
+    "d": "Members with this role can use all admin commands of the bot"
+   },
+   {
+    "c": "/setup access staffrole",
+    "a": "action?, role?",
+    "d": "Members with this role can use the moderation commands of the bot"
+   },
+   {
+    "c": "/setup access whitelist",
+    "a": "action?, user?, role?",
+    "d": "People and roles that automod and antinuke never touch"
    }
   ]
  },
@@ -1381,8 +1411,8 @@ window.FEATURES = [
    },
    {
     "c": "/role",
-    "a": "action, user, role, duration?",
-    "d": "Add or remove a role from a member"
+    "a": "action, user?, role?, duration?, who?, label?",
+    "d": "Add or remove a role, timed roles, give a role to everyone (all) or a look-only role with no powers (fake)"
    },
    {
     "c": "/nick",
