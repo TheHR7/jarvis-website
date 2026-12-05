@@ -65,3 +65,25 @@ body.home{background:var(--navy);font-size:17px}
 .tplgrid{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:860px;margin:28px auto 0}
 .tplgrid span{padding:10px 16px;border-radius:999px;border:1px solid var(--line,#2a2f3a);background:var(--card,#12151c);font-weight:600}
 @media(max-width:560px){#cr li{grid-template-columns:1fr}#cr li span,#cr li em{grid-column:1;grid-row:auto}}
+
+/* motion */
+.hero-chat .dc-msg{opacity:0;animation:rise .6s cubic-bezier(.2,.8,.2,1) forwards}
+.hero-chat .dc-msg:nth-of-type(2){animation-delay:.3s}.hero-chat .dc-msg:nth-of-type(3){animation-delay:1.1s}
+.hero-chat .dc-msg:nth-of-type(4){animation-delay:2s}.hero-chat .dc-msg:nth-of-type(5){animation-delay:2.7s}
+.hero2 .copy,.hero2-copy>*{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.hero2-copy>*:nth-child(2){animation-delay:.08s}.hero2-copy>*:nth-child(3){animation-delay:.16s}.hero2-copy>*:nth-child(4){animation-delay:.24s}.hero2-copy>*:nth-child(5){animation-delay:.32s}
+.hero-chat{animation:bob 7s ease-in-out infinite;animation-delay:3s}
+.hero2{position:relative;overflow:hidden}
+.hero2::after{content:"";position:absolute;width:520px;height:520px;right:-120px;top:-180px;background:radial-gradient(circle,rgba(139,108,255,.22),transparent 65%);animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
+.mini>div{transition:transform .25s ease,border-color .25s ease,background .25s ease}
+.mini>div:hover{transform:translateY(-4px);border-color:rgba(91,140,255,.55);background:rgba(91,140,255,.07)}
+.mini.news{grid-template-columns:repeat(4,1fr)}
+.mini>div.rv:nth-child(4n+2){transition-delay:.06s}.mini>div.rv:nth-child(4n+3){transition-delay:.12s}.mini>div.rv:nth-child(4n+4){transition-delay:.18s}
+.newblk{background:linear-gradient(180deg,rgba(91,108,255,.07),transparent)}
+.steps2 li{transition:transform .25s ease,border-color .25s ease}.steps2 li:hover{transform:translateX(5px);border-color:rgba(91,140,255,.5)}
+.btn-primary{transition:transform .2s ease,box-shadow .2s ease}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(91,108,255,.4)}
+.feed .row{animation:rise .5s ease both}.feed .row:nth-of-type(2){animation-delay:.1s}.feed .row:nth-of-type(3){animation-delay:.2s}.feed .row:nth-of-type(4){animation-delay:.3s}.feed .row:nth-of-type(5){animation-delay:.4s}
+.faq2 details{transition:background .2s}.faq2 details[open]{background:rgba(255,255,255,.025)}
+@media(max-width:900px){.mini.news{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.mini.news{grid-template-columns:1fr}.hero2::after{display:none}}
+@media(prefers-reduced-motion:reduce){.hero-chat .dc-msg{opacity:1;animation:none}.hero-chat,.hero2::after,.feed .row{animation:none}}

@@ -121,8 +121,13 @@ window.FEATURES = [
    },
    {
     "c": "/automod punishment",
-    "a": "warnings?, minutes?",
-    "d": "Set the warnings before a timeout and its length"
+    "a": "warnings?, minutes?, kick_at?, ban_at?, window?, user?, reset?",
+    "d": "Warning ladder: timeout, kick, ban after repeated warnings (or see and reset one member)"
+   },
+   {
+    "c": "/automod scam",
+    "a": "action?, minutes?, block?, test?",
+    "d": "Fake Nitro and scam links: what happens, plus your own blocked websites"
    },
    {
     "c": "/automod staff",
@@ -595,6 +600,11 @@ window.FEATURES = [
     "d": "Remove an item (admins)"
    },
    {
+    "c": "/shop trade",
+    "a": "user, item, price?",
+    "d": "Give or sell one of your items to another member (they accept or decline)"
+   },
+   {
     "c": "/buy",
     "a": "item, amount?",
     "d": "Buy an item from the shop"
@@ -974,6 +984,11 @@ window.FEATURES = [
     "c": "/minigame trivia",
     "a": "",
     "d": "Answer a question within 20 seconds and win coins"
+   },
+   {
+    "c": "/minigame hangman",
+    "a": "",
+    "d": "Guess the hidden word together with everyone in the channel"
    }
   ]
  },
@@ -1207,6 +1222,16 @@ window.FEATURES = [
     "c": "/setup backup",
     "a": "action, id?",
     "d": "Save or restore the roles and channels of this server"
+   },
+   {
+    "c": "/setup appeals",
+    "a": "channel?, enabled?, cooldown_days?",
+    "d": "Let banned people appeal. Staff accept or decline with buttons"
+   },
+   {
+    "c": "/health",
+    "a": "",
+    "d": "Check that everything you turned on can work, and see what to fix"
    },
    {
     "c": "/setup sticky",
