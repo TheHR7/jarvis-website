@@ -78,6 +78,7 @@ body.home{background:var(--navy);font-size:17px}
 .mini>div{transition:transform .25s ease,border-color .25s ease,background .25s ease}
 .mini>div:hover{transform:translateY(-4px);border-color:rgba(91,140,255,.55);background:rgba(91,140,255,.07)}
 .mini.news{grid-template-columns:repeat(4,1fr)}
+.mini.news>div{min-width:0}
 .mini>div.rv:nth-child(4n+2){transition-delay:.06s}.mini>div.rv:nth-child(4n+3){transition-delay:.12s}.mini>div.rv:nth-child(4n+4){transition-delay:.18s}
 .newblk{background:linear-gradient(180deg,rgba(91,108,255,.07),transparent)}
 .steps2 li{transition:transform .25s ease,border-color .25s ease}.steps2 li:hover{transform:translateX(5px);border-color:rgba(91,140,255,.5)}
