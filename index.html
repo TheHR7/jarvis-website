@@ -17,55 +17,71 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"JARVIS","applicationCategory":"CommunicationApplication","operatingSystem":"Discord","description":"JARVIS is a free all-in-one Discord bot: moderation, antinuke, tickets, music, AI chat, levels, economy, giveaways and a web dashboard.","url":"https://about-jarvis.kdns.fr/","image":"https://about-jarvis.kdns.fr/assets/og.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 </head>
 <body class="home">
+<div class="scrollbar" id="sb"></div>
 <div id="site-header"></div>
 <main>
 
-<section class="hero2"><div class="wrap hero2-in">
-  <div class="hero2-copy">
-    <span class="tagline">Free · Every feature included · Built by one person</span>
-    <h1>One Discord bot for moderation, tickets, music and AI chat.</h1>
-    <p class="lead">JARVIS replaces the five or six bots most servers end up running. Set it up from Discord or from a web dashboard, and keep every feature free.</p>
+<!-- HERO -->
+<section class="hero3"><div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="wrap hero3-in">
+  <div class="hero3-copy">
+    <span class="tagline"><b class="dot"></b> Free · every safety feature included · made by one person</span>
+    <h1>The Discord bot that <span class="grad">runs your server</span> while you sleep.</h1>
+    <p class="lead">Moderation, antinuke, tickets, music, AI chat, levels and a full web dashboard. One bot instead of six, set up in two minutes.</p>
     <div class="cta">
-      <a class="btn btn-primary" data-invite href="#">Add to Discord</a>
-      <a class="btn btn-ghost" href="https://jarvis-dashboard-official.vercel.app" target="_blank" rel="noopener">Open dashboard</a>
-      <a class="btn btn-ghost" href="commands.html">Commands</a>
+      <a class="btn btn-primary big" data-invite href="#">Add to Discord</a>
+      <a class="btn btn-ghost big" href="https://jarvis-dashboard-official.vercel.app" target="_blank" rel="noopener">Try the dashboard demo</a>
     </div>
-    <ul class="pills"><li>Antinuke</li><li>Tickets with transcripts</li><li>Automod</li><li>Music</li><li>AI chat</li><li>Levels</li><li>Giveaways</li><li>Role panels</li><li>Economy</li><li>Web dashboard</li></ul>
+    <div class="trust"><span>✓ No Administrator needed</span><span>✓ No ads</span><span>✓ Dashboard + Hinglish</span></div>
   </div>
-  <div class="dc hero-chat" aria-label="Example conversation">
-    <div class="dc-bar"># general <span>example</span></div>
-    <div class="dc-msg"><i class="av a-o">R</i><div><b>rohan</b><p><span class="mn">@JARVIS</span> suggest a gaming nickname</p></div></div>
-    <div class="dc-msg"><i class="av bot"></i><div><b>JARVIS <em>BOT</em></b><p>Try <b>NightHawk</b>, <b>PixelRonin</b> or <b>ShadowVolt</b>. Tell me the game and I will sharpen it.</p></div></div>
-    <div class="dc-msg"><i class="av a-g">A</i><div><b>aman</b><p>/rank</p></div></div>
-    <div class="dc-msg"><i class="av bot"></i><div><b>JARVIS <em>BOT</em></b><div class="emb"><img src="assets/card-rank.webp" alt="Rank card with level, rank and XP bar" width="934" height="282"></div></div></div>
+  <div class="hero3-vis" id="tilt">
+    <div class="frame main"><div class="frame-bar"><i></i><i></i><i></i><span>dashboard</span></div><img src="assets/shot-dashboard.webp" alt="JARVIS dashboard overview (demo data)" width="1400" height="885" fetchpriority="high"></div>
+    <div class="float f1"><div class="emb"><img src="assets/card-rank.webp" alt="Rank card" width="934" height="282"></div></div>
+    <div class="float f2"><div class="emb"><img src="assets/card-welcome.webp" alt="Welcome card" width="960" height="320"></div></div>
+    <div class="float chip c1">🛡️ Raid blocked in 0.4 s</div>
+    <div class="float chip c2">🎫 Ticket #0042 opened</div>
   </div>
 </div></section>
 
+<!-- STATS -->
+<section class="stats"><div class="wrap"><div class="statrow">
+  <div><b data-to="99">0</b><span>commands</span></div>
+  <div><b data-to="9">0</b><span>antinuke protections</span></div>
+  <div><b data-to="16">0</b><span>server templates</span></div>
+  <div><b data-to="25">0</b><span>dashboard pages</span></div>
+  <div><b>Free</b><span>for every safety feature</span></div>
+</div></div></section>
 
-<section class="blk newblk" id="new"><div class="wrap">
-  <div class="head"><span class="kick">Version 6.0 · major update</span><h2>What changed this time.</h2><p>Less guessing, fewer surprises. Everything below is live and free.</p></div>
-  <div class="mini news">
-    <div class="rv"><h3>Health check</h3><p>One list that says what is set up wrong and how to fix it. If a permission disappears later, the server owner gets a private message.</p></div>
-    <div class="rv"><h3>Ban appeals</h3><p>Banned people press a button in their DM. Staff accept or decline in a channel. Accept unbans them.</p></div>
-    <div class="rv"><h3>Anti-scam</h3><p>Fake Nitro, fake Steam and look-alike links are removed at once, and the account is timed out.</p></div>
-    <div class="rv"><h3>Warning ladder</h3><p>Warn, then timeout, then kick, then ban. You pick the numbers.</p></div>
-    <div class="rv"><h3>Backup and restore</h3><p>Roles, channels and settings. A preview first, and nothing is ever deleted.</p></div>
-    <div class="rv"><h3>Activity log</h3><p>A live list on the dashboard of what happened. Message text is never saved.</p></div>
-    <div class="rv"><h3>Trading</h3><p><code>/shop trade</code> gives or sells an item to another member.</p></div>
-    <div class="rv"><h3>Quick setup</h3><p>One button in the wizard finds your channels, turns on the basics and tells you what is left.</p></div>
-    <div class="rv"><h3>Hinglish</h3><p>Errors and the health report in English or Hinglish, per server.</p></div>
-    <div class="rv"><h3>Premium, optional</h3><p>Your own bot name, picture, banner and bio in your server, card themes, AI personalities, analytics and higher limits. Safety stays free for everyone. Ask in the support server.</p></div>
-    <div class="rv"><h3>Hangman</h3><p><code>/minigame hangman</code>. The whole channel guesses together.</p></div>
+<div class="marquee" aria-hidden="true"><div class="track" id="marq"></div></div>
+
+<!-- BENTO -->
+<section id="features" class="blk"><div class="wrap">
+  <div class="rv head"><span class="kick">Everything in one bot</span><h2>Replace five bots with one that talks to itself.</h2><p>Every part works from Discord commands and from the web dashboard, so you choose what is easier.</p></div>
+  <div class="bento">
+    <article class="bx rv span2"><div class="ic">🛡️</div><h3>Antinuke and automod</h3><p>Mass bans, channel deletes, webhook spam and bot adds are stopped in under a second. Scam links and spam are removed on sight.</p><img src="assets/shot-antinuke.webp" alt="Antinuke page of the dashboard" loading="lazy" width="1400" height="885"></article>
+    <article class="bx rv"><div class="ic">🎫</div><h3>Tickets</h3><p>Types, claim, priority, ratings, transcripts, and your own questions per type.</p></article>
+    <article class="bx rv"><div class="ic">🎵</div><h3>Music</h3><p>SoundCloud, Spotify links, filters and 24/7 mode.</p></article>
+    <article class="bx rv"><div class="ic">🤖</div><h3>AI chat</h3><p>On a ping, on a reply, in one channel or nowhere. You decide.</p></article>
+    <article class="bx rv"><div class="ic">🏆</div><h3>Levels</h3><p>Rank cards, level rewards, voice XP and leaderboards.</p></article>
+    <article class="bx rv"><div class="ic">🎁</div><h3>Giveaways</h3><p>Role requirements, bonus entries and rerolls.</p></article>
+    <article class="bx rv"><div class="ic">🎭</div><h3>Role panels</h3><p>Buttons or a dropdown. Members pick their roles.</p></article>
+    <article class="bx rv span2"><div class="ic">🖥️</div><h3>A dashboard that does it all</h3><p>Log in with Discord and control welcome, goodbye, tickets, logs, automod, AI and more. Type to search long lists, and watch live previews while you edit.</p><img src="assets/shot-health.webp" alt="Health check page of the dashboard" loading="lazy" width="1400" height="885"></article>
+    <article class="bx rv"><div class="ic">💰</div><h3>Economy</h3><p>Daily rewards, shop, trading, games.</p></article>
+    <article class="bx rv"><div class="ic">📈</div><h3>Invites and stats</h3><p>Who invited whom, server stats channels, activity.</p></article>
+    <article class="bx rv"><div class="ic">💾</div><h3>Backups</h3><p>Save roles, channels and settings. Restore what went missing.</p></article>
+    <article class="bx rv"><div class="ic">⏰</div><h3>Scheduled messages</h3><p>Announcements that send themselves: every day at 9, every Friday, or once on a date.</p></article>
+    <article class="bx rv"><div class="ic">🎙️</div><h3>Voice rooms</h3><p>Join to create your own room with a control panel.</p></article>
+    <article class="bx rv"><div class="ic">⭐</div><h3>Starboard and suggestions</h3><p>The best messages saved, ideas voted on.</p></article>
   </div>
-  <div class="cta c"><a class="btn btn-ghost" href="changelog.html#v6.0.0">Read the full changelog</a></div>
 </div></section>
 
-<section id="features" class="blk"><div class="wrap two">
+<!-- PROTECTION -->
+<section class="blk alt"><div class="wrap two">
   <div class="rv copy">
     <span class="kick">Protection</span>
     <h2>Stops a raid before it turns into a rebuild.</h2>
-    <p>Antinuke watches bans, kicks, channel and role deletes, webhooks and bot adds. You choose the limits and the punishment. If someone crosses them, JARVIS acts first and restores what was deleted.</p>
-    <ul class="ticks"><li>9 antinuke protections with a trusted list of up to 100 people</li><li>Automod for spam, invites, caps, mentions and scam links</li><li>Warnings that escalate to timeout, kick or ban by themselves</li><li>Anti-raid lockdown with one button</li></ul>
+    <p>You choose the limits and the punishment. If someone crosses them, JARVIS acts first and puts back what was deleted.</p>
+    <ul class="ticks"><li>9 antinuke protections and a trusted list</li><li>Automod for spam, invites, caps, mentions and scam links</li><li>Warnings that climb from timeout to kick to ban</li><li>Ban appeals with a button in the DM</li></ul>
   </div>
   <div class="dc feed rv" aria-label="Example protection log">
     <div class="dc-bar">#mod-log <span>example</span></div>
@@ -77,11 +93,23 @@
   </div>
 </div></section>
 
-<section class="blk alt"><div class="wrap two flip">
+<!-- TICKETS -->
+<section class="blk"><div class="wrap two flip">
+  <div class="rv copy">
+    <span class="kick">Tickets</span>
+    <h2>A support desk you can shape from the browser.</h2>
+    <p>Add ticket types, pick the Discord category for each one, write your own questions, add more staff roles, and see the panel before you post it.</p>
+    <ul class="ticks"><li>Live preview of the panel and the pop-up form</li><li>Own questions per type, or no form at all</li><li>A category for each type, picked from a list</li><li>Transcripts that open in a browser</li></ul>
+  </div>
+  <figure class="rv shot flat"><img src="assets/shot-panel.webp" alt="Ticket panel preview in the dashboard" loading="lazy" width="1684" height="834"></figure>
+</div></section>
+
+<!-- CARDS -->
+<section class="blk alt"><div class="wrap two">
   <div class="rv copy">
     <span class="kick">Welcome and levels</span>
     <h2>Every new member gets a proper hello.</h2>
-    <p>A picture card with the member's photo and name, your own text, a DM, an auto role. Chat to earn XP, climb the ranks and get level reward roles.</p>
+    <p>A picture card with the member's photo, your own text, an optional DM, and an auto role. Chatting earns XP, ranks and reward roles. Goodbye messages can send a private note too.</p>
     <div class="seg" id="seg-w">
       <button class="on" data-img="assets/card-welcome.webp" data-w="960" data-h="320" data-alt="Welcome card">Welcome card</button>
       <button data-img="assets/card-level.webp" data-w="900" data-h="300" data-alt="Level up card">Level-up card</button>
@@ -94,14 +122,18 @@
   </div>
 </div></section>
 
-<section class="blk"><div class="wrap two">
+<!-- AI -->
+<section class="blk"><div class="wrap two flip">
   <div class="rv copy">
-    <span class="kick">AI chat</span>
-    <h2>Ping it or give it a channel. It answers.</h2>
-    <p>Mention JARVIS in any channel, or pick channels where it chats freely. Teach it your server's facts from the dashboard. Bring your own AI key to set your own limits for replies.</p>
-    <ul class="ticks"><li>Works in English, Hinglish and more</li><li>Short answers by default, you set the length</li><li>Rate limits so one person cannot burn the quota</li></ul>
+    <span class="kick">AI chat · free for every server</span>
+    <h2>You decide where the AI talks.</h2>
+    <p>Pick the behaviour that fits your community. Change it any time with <code>/ai mode</code> or on the dashboard.</p>
+    <div class="modes">
+      <span>💬 Free chat in a channel</span><span>📣 Only when pinged</span><span>↩️ Only on a reply</span><span>🚫 Never in some channels</span><span>🔕 Fully off</span>
+    </div>
+    <p class="small">Premium servers also get extra AI keys, so the AI keeps answering when the normal daily limit is used up.</p>
   </div>
-  <div class="dc" aria-label="Example AI chat">
+  <div class="dc rv" aria-label="Example AI chat">
     <div class="dc-bar"># general <span>example</span></div>
     <div class="dc-msg"><i class="av a-g">A</i><div><b>aman</b><p><span class="mn">@JARVIS</span> what are the server rules?</p></div></div>
     <div class="dc-msg"><i class="av bot"></i><div><b>JARVIS <em>BOT</em></b><p>The rules are in #rules: be respectful, no spam, no ads. In short, be kind to everyone.</p></div></div>
@@ -110,76 +142,78 @@
   </div>
 </div></section>
 
+<!-- DASHBOARD -->
 <section class="blk alt" id="dashboard"><div class="wrap">
-  <div class="rv head"><span class="kick">Web dashboard</span><h2>Everything the commands do, in your browser.</h2>
-  <p>Log in with Discord, pick your server, change settings, post panels, start giveaways, upload banners. Try it without logging in: the demo uses fake data.</p></div>
+  <div class="rv head center"><span class="kick">Web dashboard</span><h2>Everything the commands do, in your browser.</h2>
+  <p>Log in with Discord, pick your server, change settings, post panels, start giveaways, upload banners. The demo uses fake data and needs no login.</p></div>
   <div class="seg center" id="seg-d">
     <button class="on" data-img="assets/shot-dashboard.webp">Overview</button>
     <button data-img="assets/shot-tickets.webp">Tickets</button>
     <button data-img="assets/shot-antinuke.webp">Antinuke</button>
+    <button data-img="assets/shot-ai.webp">AI chat</button>
+    <button data-img="assets/shot-analytics.webp">Analytics</button>
+    <button data-img="assets/shot-health.webp">Health</button>
   </div>
-  <figure class="shot"><img id="d-img" src="assets/shot-dashboard.webp" alt="JARVIS dashboard (demo data)" width="1400" height="837" loading="lazy"><figcaption>Dashboard with demo data. Nothing here is a real server.</figcaption></figure>
+  <figure class="shot frame big"><div class="frame-bar"><i></i><i></i><i></i><span>jarvis-dashboard-official.vercel.app</span></div><img id="d-img" src="assets/shot-dashboard.webp" alt="JARVIS dashboard (demo data)" width="1400" height="885" loading="lazy"><figcaption>Dashboard with demo data. Nothing here is a real server.</figcaption></figure>
   <div class="cta c"><a class="btn btn-primary" href="https://jarvis-dashboard-official.vercel.app" target="_blank" rel="noopener">Try the demo</a><a class="btn btn-ghost" data-invite href="#">Add to Discord</a></div>
 </div></section>
 
-<section class="blk"><div class="wrap">
-  <div class="rv head"><span class="kick">And more</span><h2>The rest of the toolbox.</h2></div>
-  <div class="mini">
-    <div class="rv"><h3>Tickets</h3><p>Ticket types, claim, priority, ratings, transcripts that open in a browser and per-type numbering.</p></div>
-    <div class="rv"><h3>Music</h3><p>SoundCloud, Spotify links, queue, filters and 24/7 mode.</p></div>
-    <div class="rv"><h3>Giveaways</h3><p>Role requirements, bonus entries, rerolls. Start from Discord or the dashboard.</p></div>
-    <div class="rv"><h3>Role panels</h3><p>Buttons or a dropdown. Members pick their own roles.</p></div>
-    <div class="rv"><h3>Economy</h3><p>Daily rewards, games, a shop with role items, leaderboards.</p></div>
-    <div class="rv"><h3>Invite tracker</h3><p>Who invited whom, a top list and role rewards.</p></div>
-    <div class="rv"><h3>Voice rooms</h3><p>Join to create your own room with a button panel.</p></div>
-    <div class="rv"><h3>Fun</h3><p>Memes, jokes, mini games and 80+ anime reaction GIFs.</p></div>
-    <div class="rv"><h3>Server templates</h3><p>One command builds roles, channels, role panels and a ticket desk. Plus live counters.</p></div>
-    <div class="rv"><h3>Backups</h3><p>Save roles and channels, restore what went missing.</p></div>
-    <div class="rv"><h3>Starboard and suggestions</h3><p>Best messages saved, ideas voted on.</p></div>
-    <div class="rv"><h3>Slash and prefix</h3><p>Every command works as <code>/play</code> and <code>!play</code>.</p></div>
+<!-- PREMIUM -->
+<section id="premium" class="blk"><div class="wrap">
+  <div class="rv head center"><span class="kick">Premium · optional</span><h2>Safety is free. Premium adds style and room.</h2><p>No moderation tool is locked. Premium servers get extras and higher limits. Ask in the support server.</p></div>
+  <div class="perks">
+    <div class="rv"><i>🎨</i><h3>Your own bot look</h3><p>Name, picture, banner and bio in your server only, plus the colour and footer of its messages.</p></div>
+    <div class="rv"><i>🧠</i><h3>Extra AI keys</h3><p>When the normal daily AI limit ends, premium servers keep going on extra keys.</p></div>
+    <div class="rv"><i>🖼️</i><h3>Card themes</h3><p>More looks for rank, level-up and welcome cards, and more XP bar styles.</p></div>
+    <div class="rv"><i>📊</i><h3>Analytics</h3><p>Members, busiest hours and top channels, plus a daily or weekly report.</p></div>
+    <div class="rv"><i>🎫</i><h3>More staff roles</h3><p>Up to 8 extra ticket staff roles, and 50 ticket types.</p></div>
+    <div class="rv"><i>📜</i><h3>Longer logs</h3><p>90 days of activity with CSV export, and backups every 6 hours.</p></div>
+    <div class="rv"><i>⚡</i><h3>Higher limits</h3><p>Bigger shop, more auto replies, a longer music queue and longer AI answers.</p></div>
+    <div class="rv"><i>👥</i><h3>Share the keys</h3><p>The server owner can let trusted admins manage the Branding page.</p></div>
   </div>
+  <div class="cta c"><a class="btn btn-primary" data-support href="#">Ask about Premium</a><a class="btn btn-ghost" href="changelog.html#v6.0.0">See what is new in 6.0</a></div>
+  <div class="two prem-show"><figure class="rv shot flat"><img src="assets/shot-premium.webp" alt="Premium page of the dashboard" loading="lazy" width="1400" height="885"></figure><figure class="rv shot flat"><img src="assets/shot-branding.webp" alt="Branding page of the dashboard" loading="lazy" width="1400" height="885"></figure></div>
 </div></section>
 
-<section class="blk alt" id="control"><div class="wrap">
-  <div class="rv head"><span class="kick">Control</span><h2>You decide who can do what.</h2><p>Built for owners who share the work with a team, without handing out the keys.</p></div>
-  <div class="mini">
-    <div class="rv"><h3>Extra owners</h3><p>Trusted people who count as the owner for antinuke. Only the real owner can add them.</p></div>
-    <div class="rv"><h3>Admin and staff roles</h3><p>Give a role the bot's admin or moderation commands, without giving it Discord's Administrator.</p></div>
-    <div class="rv"><h3>Whitelist</h3><p>People and roles that automod and antinuke never touch.</p></div>
-    <div class="rv"><h3>Maintenance mode</h3><p>Hide the server except the channels you keep and show a #maintenance channel. Off puts every channel back as it was.</p></div>
-    <div class="rv"><h3>Media-only channels</h3><p>Pictures, videos and files only. Everything else is removed.</p></div>
-    <div class="rv"><h3>Cases</h3><p>Every warn, timeout, kick and ban gets a number. Open one, or see the latest ones in the dashboard.</p></div>
-    <div class="rv"><h3>Bulk tools</h3><p>Give a role to everyone, or unban everyone, each with a confirm step and a log entry.</p></div>
-    <div class="rv"><h3>Look-only roles</h3><p>A role that shows a name like Admin or Premium but has no permissions at all.</p></div>
+<!-- NEW -->
+<section class="blk alt newblk" id="new"><div class="wrap">
+  <div class="rv head"><span class="kick">Version 6.0 · major update</span><h2>What changed this time.</h2><p>Less guessing, fewer surprises. Everything below is live.</p></div>
+  <div class="chips">
+    <span class="rv">Health check</span><span class="rv">Ban appeals</span><span class="rv">Anti-scam</span><span class="rv">Warning ladder</span><span class="rv">Backup and restore</span><span class="rv">Activity log</span><span class="rv">Trading</span><span class="rv">Hangman</span><span class="rv">Quick setup</span><span class="rv">Hinglish mode</span><span class="rv">AI modes</span><span class="rv">Ticket questions</span><span class="rv">Goodbye DM</span><span class="rv">Scheduled messages</span><span class="rv">Searchable dashboard lists</span><span class="rv">Panel preview</span>
   </div>
-  <div class="cta c"><a class="btn btn-primary" href="JARVIS-command-guide.pdf">Download the command guide (PDF)</a><a class="btn btn-ghost" href="commands.html">Browse commands</a></div>
+  <div class="cta c"><a class="btn btn-ghost" href="changelog.html#v6.0.0">Read the full changelog</a></div>
 </div></section>
 
+<!-- SETUP -->
 <section id="setup" class="blk"><div class="wrap">
   <div class="rv head"><span class="kick">Setup</span><h2>Two minutes, three steps.</h2></div>
   <ol class="steps2">
     <li class="rv"><b>Add the bot.</b> Click Add to Discord and approve. It does not ask for Administrator.</li>
-    <li class="rv"><b>Run <code>/setup wizard</code>.</b> Pick the welcome channel, logs and roles from menus. Then <code>/ticket setup</code> and <code>/antinuke preset standard</code> if you want them.</li>
+    <li class="rv"><b>Run <code>/setup wizard</code>.</b> Pick the welcome channel, logs and roles from menus. Or press Quick setup. Then <code>/ticket setup</code> and <code>/antinuke preset standard</code>.</li>
     <li class="rv"><b>Move the JARVIS role up.</b> Drag it above the roles it should manage, then try <code>/help</code>.</li>
   </ol>
 </div></section>
 
-<section id="custom" class="blk alt"><div class="wrap two">
-  <div class="rv copy">
-    <span class="kick">Custom branding</span>
-    <h2>Give the bot your own name and picture.</h2>
-    <p>I can set a custom name, avatar, banner and bio for the bot inside your server. Other servers do not see it. It is set up by hand, so this is the one thing that costs money. Every feature stays free.</p>
-    <div class="cta"><a class="btn btn-primary" data-support href="#">Ask in the support server</a></div>
-  </div>
-  <div class="dc" aria-label="Branding example"><div class="dc-bar"># general <span>example</span></div>
-    <div class="dc-msg"><i class="av a-o">Y</i><div><b>Your Server Bot <em>BOT</em></b><p>Welcome to the server! Your name, your picture, same features.</p></div></div></div>
+<!-- FIND A COMMAND -->
+<section class="blk alt" id="try"><div class="wrap">
+  <div class="rv head center"><span class="kick">Find a command</span><h2>Type what you want to do.</h2><p>Search all <span id="cc">99</span> commands, right here.</p></div>
+  <div class="cmdbox"><input id="cq" type="search" placeholder="try: ban, ticket, giveaway, play, rank…" autocomplete="off" aria-label="Search commands"><ul id="cr"></ul></div>
+  <div class="cta c" style="margin-top:22px"><a class="btn btn-ghost" href="JARVIS-command-guide.pdf">Download the command guide (PDF)</a><a class="btn btn-ghost" href="commands.html">Browse commands</a></div>
 </div></section>
 
-<section id="faq" class="blk"><div class="wrap narrow">
+<section class="blk" id="templates"><div class="wrap">
+  <div class="rv head center"><span class="kick">Templates</span><h2>16 server layouts, one command.</h2><p><code>/setup template</code> builds roles, channels, role panels, a ticket desk and staff-only log channels. You see a preview first.</p></div>
+  <div class="tplgrid">
+    <span>🎮 Gaming</span><span>🌍 Community</span><span>📚 Study</span><span>🎥 Creator</span><span>💼 Business</span><span>⛏️ Minecraft</span><span>🍥 Anime</span><span>🎭 Roleplay</span><span>🏆 Clan</span><span>🌙 Chill</span><span>🛒 Shop</span><span>📈 Trading</span><span>🎧 Music</span><span>💻 Coding</span><span>🎨 Art</span><span>🤖 Bot support</span>
+  </div>
+</div></section>
+
+<section id="faq" class="blk alt"><div class="wrap narrow">
   <div class="rv head"><span class="kick">FAQ</span><h2>Common questions</h2></div>
   <div class="faq2">
-    <details><summary>Is JARVIS free?</summary><p>Yes. Only the optional custom bot profile costs money.</p></details>
+    <details><summary>Is JARVIS free?</summary><p>Yes. Every safety feature is free for every server. Premium is optional and adds extras like your own bot look, themes and higher limits.</p></details>
     <details><summary>Which permissions does it need?</summary><p>No Administrator. Only what features need: Manage Channels, Manage Roles, Ban and Kick, View Audit Log, Manage Messages, Manage Webhooks and similar.</p></details>
+    <details><summary>Can I choose where the AI answers?</summary><p>Yes, for free. Use one channel, only pings, only replies, block some channels, or turn it off, with <code>/ai mode</code> or the dashboard.</p></details>
     <details><summary>Where can it play music from?</summary><p>SoundCloud, Spotify songs, albums and playlists, and direct audio links. <code>/247 enable</code> keeps it in voice all day.</p></details>
     <details><summary>How does antinuke work?</summary><p>You set how many bans, kicks, deletes and so on are allowed in how many seconds, and the punishment. If someone goes over, JARVIS acts and restores what it can.</p></details>
     <details><summary>What data do you store?</summary><p>Only what features need: settings, levels, tickets. Read the <a href="privacy.html">privacy policy</a>. Data is deleted when the bot leaves your server.</p></details>
@@ -187,25 +221,13 @@
   </div>
 </div></section>
 
-<section class="blk alt" id="try"><div class="wrap">
-  <div class="rv head"><span class="kick">Find a command</span><h2>Type what you want to do.</h2><p>Search all <span id="cc">99</span> commands, right here.</p></div>
-  <div class="cmdbox"><input id="cq" type="search" placeholder="try: ban, ticket, giveaway, play, rank…" autocomplete="off" aria-label="Search commands"><ul id="cr"></ul></div>
-</div></section>
-
-<section class="blk" id="templates"><div class="wrap">
-  <div class="rv head"><span class="kick">Templates</span><h2>16 server layouts, one command.</h2><p><code>/setup template</code> builds roles, channels, role panels, a ticket desk and staff-only log channels. You see a preview first and nothing is built until you press the button.</p></div>
-  <div class="tplgrid">
-    <span>🎮 Gaming</span><span>🌍 Community</span><span>📚 Study</span><span>🎥 Creator</span><span>💼 Business</span><span>⛏️ Minecraft</span><span>🍥 Anime</span><span>🎭 Roleplay</span><span>🏆 Clan</span><span>🌙 Chill</span><span>🛒 Shop</span><span>📈 Trading</span><span>🎧 Music</span><span>💻 Coding</span><span>🎨 Art</span><span>🤖 Bot support</span>
-  </div>
-</div></section>
-
 <section class="blk"><div class="wrap">
   <div class="rv endcta"><h2>Add JARVIS to your server.</h2><p>Free, and it takes about two minutes.</p>
-    <div class="cta c"><a class="btn btn-primary" data-invite href="#">Add to Discord</a><a class="btn btn-ghost" data-support href="#">Support server</a><a class="btn btn-ghost" href="https://jarvis-dashboard-official.vercel.app" target="_blank" rel="noopener">Dashboard</a></div></div>
+    <div class="cta c"><a class="btn btn-primary big" data-invite href="#">Add to Discord</a><a class="btn btn-ghost big" data-support href="#">Support server</a><a class="btn btn-ghost big" href="https://jarvis-dashboard-official.vercel.app" target="_blank" rel="noopener">Dashboard</a></div></div>
 </div></section>
 </main>
 <div id="site-footer"></div>
-<script src="config.js"></script><script src="data.js"></script><script src="site.js"></script>
+<script src="config.js"></script><script src="data.js"></script><script src="site.js"></script><script src="home.js"></script>
 <script>
 (function(){
   var q=document.getElementById('cq'),r=document.getElementById('cr'),all=[];
