@@ -13,4 +13,6 @@ window.BOT = {
   lastUpdated: 'November 5, 2026',
   // Your real numbers (optional). Leave 0 to hide the server counter.
   servers: 0,
+  // Live status page reads this link (your Vercel dashboard address + /api/status).
+  statusUrl: 'https://jarvis-dashboard-official.vercel.app/api/status',
 };

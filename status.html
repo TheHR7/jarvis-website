@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Status | JARVIS</title>
+<meta name="description" content="Is JARVIS online right now? Live status.">
+<meta name="theme-color" content="#030814">
+<meta property="og:title" content="Status | JARVIS"><meta property="og:description" content="Is JARVIS online right now? Live status."><meta property="og:image" content="https://about-jarvis.kdns.fr/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="JARVIS, the all-in-one Discord bot"><meta property="og:site_name" content="JARVIS"><meta property="og:url" content="https://about-jarvis.kdns.fr/status.html"><meta name="twitter:image" content="https://about-jarvis.kdns.fr/assets/og.jpg"><meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Outfit:wght@300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://about-jarvis.kdns.fr/status.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap doc">
+<h1>Status</h1>
+<p>Is JARVIS online right now? This page checks every 30 seconds.</p>
+<div id="st" class="stcard" aria-live="polite"><div class="stdot" id="stdot"></div><div><div class="sttitle" id="sttitle">Checking…</div><div class="stsub" id="stsub"></div></div></div>
+<div class="stgrid" id="stgrid"></div>
+<p class="stnote">This page only shows whether the bot is online, its speed and how many servers it is in. Nothing private is shown. If it says offline for a long time, tell us in the <a href="#" id="stsupport">support server</a>.</p>
+<style>
+.stcard{display:flex;gap:16px;align-items:center;padding:22px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(255,255,255,.04);margin:18px 0}
+.stdot{width:18px;height:18px;border-radius:50%;background:#7a8499;flex:none}
+.stdot.on{background:#3ddc84;box-shadow:0 0 0 6px rgba(61,220,132,.18);animation:stp 2s infinite}.stdot.off{background:#ff5d5d;box-shadow:0 0 0 6px rgba(255,93,93,.18)}
+@keyframes stp{50%{box-shadow:0 0 0 10px rgba(61,220,132,0)}}
+.sttitle{font-size:1.35rem;font-weight:600}.stsub{opacity:.7;font-size:.92rem;margin-top:2px}
+.stgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stbox{padding:16px;border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(255,255,255,.03)}
+.stbox b{display:block;font-size:1.5rem}.stbox span{opacity:.65;font-size:.85rem}.stnote{opacity:.65;font-size:.9rem;margin-top:22px}
+@media (prefers-reduced-motion:reduce){.stdot.on{animation:none}}
+</style>
+<script>
+window.addEventListener('load',function(){
+  var URL_=(window.BOT&&window.BOT.statusUrl)||'';
+  var $=function(i){return document.getElementById(i)};
+  function up(s){var d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return d?d+'d '+h+'h':h?h+'h '+m+'m':m+'m'}
+  function box(v,l){var d=document.createElement('div');d.className='stbox';var b=document.createElement('b');b.textContent=v;var s=document.createElement('span');s.textContent=l;d.appendChild(b);d.appendChild(s);return d}
+  function show(ok,sub,data){
+    $('stdot').className='stdot '+(ok===true?'on':ok===false?'off':'');
+    $('sttitle').textContent=ok===true?'JARVIS is online':ok===false?'JARVIS looks offline':'Status unavailable';
+    $('stsub').textContent=sub;var g=$('stgrid');g.textContent='';
+    if(data&&ok){g.appendChild(box(data.ping!=null?data.ping+' ms':'-','Speed (ping)'));g.appendChild(box(data.servers!=null?String(data.servers):'-','Servers'));g.appendChild(box(data.uptime!=null?up(data.uptime):'-','Running for'));if(data.version)g.appendChild(box(data.version,'Version'))}
+  }
+  function check(){
+    if(!URL_){show(null,'The status link is not set yet.');return}
+    fetch(URL_,{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+      if(d&&d.online===true)show(true,'Checked '+new Date().toLocaleTimeString(),d);
+      else show(false,d&&d.reachable?'The bot is starting or reconnecting to Discord.':'The bot did not answer. It may be restarting.',d);
+    }).catch(function(){show(null,'Could not load the status right now. Try again soon.')});
+  }
+  check();setInterval(check,30000);
+  var a=$('stsupport');if(window.BOT&&BOT.supportServer){a.href=BOT.supportServer}else a.removeAttribute('href');
+});
+</script>
+</main>
+<div id="site-footer"></div>
+<script src="config.js"></script><script src="data.js"></script><script src="site.js"></script>
+</body></html>
