@@ -300,3 +300,5 @@ body::before{content:"";position:fixed;left:-10%;right:-10%;top:-12%;height:560p
 @keyframes strip{to{transform:translateX(-50%)}}
 @media(max-width:860px){.facts{justify-content:center}.fl{display:none}}
 @media(prefers-reduced-motion:reduce){.strip-in,.aur,.fl{animation:none}}
+
+.doc table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.95rem}.doc th,.doc td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.1);vertical-align:top}.doc th{opacity:.7;font-weight:500}.doc ul,.doc ol{padding-left:22px;line-height:1.7}

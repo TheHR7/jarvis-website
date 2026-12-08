@@ -21,6 +21,9 @@
 <p>Is JARVIS online right now? This page checks every 30 seconds.</p>
 <div id="st" class="stcard" aria-live="polite"><div class="stdot" id="stdot"></div><div><div class="sttitle" id="sttitle">Checking…</div><div class="stsub" id="stsub"></div></div></div>
 <div class="stgrid" id="stgrid"></div>
+<h2 class="sth">Last 30 days</h2>
+<div class="stbars" id="stbars" role="img" aria-label="Uptime for each of the last 30 days"></div>
+<div class="stleg" id="stleg"></div>
 <p class="stnote">This page only shows whether the bot is online, its speed and how many servers it is in. Nothing private is shown. If it says offline for a long time, tell us in the <a href="#" id="stsupport">support server</a>.</p>
 <style>
 .stcard{display:flex;gap:16px;align-items:center;padding:22px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(255,255,255,.04);margin:18px 0}
@@ -30,7 +33,7 @@
 .sttitle{font-size:1.35rem;font-weight:600}.stsub{opacity:.7;font-size:.92rem;margin-top:2px}
 .stgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .stbox{padding:16px;border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(255,255,255,.03)}
-.stbox b{display:block;font-size:1.5rem}.stbox span{opacity:.65;font-size:.85rem}.stnote{opacity:.65;font-size:.9rem;margin-top:22px}
+.stbox b{display:block;font-size:1.5rem}.stbox span{opacity:.65;font-size:.85rem}.sth{margin:30px 0 10px;font-size:1.1rem}.stbars{display:flex;gap:3px;height:42px;align-items:stretch}.stbars i{flex:1;border-radius:3px;background:#3ddc84;min-width:3px;cursor:default}.stbars i.mid{background:#f5c542}.stbars i.low{background:#ff5d5d}.stbars i.none{background:rgba(255,255,255,.12)}.stbars i.upd{background:#3ddc84;box-shadow:inset 0 -6px 0 #5aa9ff}.stleg{opacity:.65;font-size:.85rem;margin-top:8px}.stnote{opacity:.65;font-size:.9rem;margin-top:22px}
 @media (prefers-reduced-motion:reduce){.stdot.on{animation:none}}
 </style>
 <script>
@@ -39,10 +42,18 @@ window.addEventListener('load',function(){
   var $=function(i){return document.getElementById(i)};
   function up(s){var d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return d?d+'d '+h+'h':h?h+'h '+m+'m':m+'m'}
   function box(v,l){var d=document.createElement('div');d.className='stbox';var b=document.createElement('b');b.textContent=v;var s=document.createElement('span');s.textContent=l;d.appendChild(b);d.appendChild(s);return d}
+  function bars(h){
+    var b=$('stbars'),l=$('stleg');b.textContent='';
+    if(!h||!h.days){l.textContent='History will show here after the bot has run for a day.';return}
+    h.days.forEach(function(x){var i=document.createElement('i');var u=x.up;
+      i.className=u===null?'none':u>=99.9?(x.planned>0?'upd':''):u>=98?'mid':'low';
+      i.title=x.d+': '+(u===null?'no data':u+'% online')+(x.planned>0?' (+'+x.planned+' min planned update)':'');b.appendChild(i)});
+    l.textContent=(h.avg!==null?h.avg+'% online in the last 30 days. ':'')+'Blue line = planned update (not counted). Very short restarts (15 seconds or less) are never counted.';
+  }
   function show(ok,sub,data){
     $('stdot').className='stdot '+(ok===true?'on':ok===false?'off':'');
     $('sttitle').textContent=ok===true?'JARVIS is online':ok===false?'JARVIS looks offline':'Status unavailable';
-    $('stsub').textContent=sub;var g=$('stgrid');g.textContent='';
+    $('stsub').textContent=sub;var g=$('stgrid');g.textContent='';bars(data&&data.history);
     if(data&&ok){g.appendChild(box(data.ping!=null?data.ping+' ms':'-','Speed (ping)'));g.appendChild(box(data.servers!=null?String(data.servers):'-','Servers'));g.appendChild(box(data.uptime!=null?up(data.uptime):'-','Running for'));if(data.version)g.appendChild(box(data.version,'Version'))}
   }
   function check(){
