@@ -25,12 +25,13 @@
 <p>Only what its features need:</p>
 <ul>
 <li><strong>Server settings:</strong> the server ID and settings admins choose, such as welcome, log, suggestion, starboard and AI channel IDs, role IDs, welcome text, prefix, automod, antinuke and anti-raid settings, banned words, auto replies, vanity text and the antinuke trusted list.</li>
-<li><strong>Server backups:</strong> only if an admin uses <code>/setup backup</code> or turns on the daily backup: the names, order and permission settings of roles, categories and channels (no messages, no member data). The last 5 are kept and deleted when the bot leaves.</li>
+<li><strong>Server backups:</strong> only if an admin uses <code>/setup backup</code> or turns on the daily backup: the names, order and permission settings of roles, categories and channels (no messages, no member data). Normal servers keep the last 5, Premium servers the last 30. They are deleted when the bot leaves.</li>
 <li><strong>Ban appeals:</strong> if a banned person presses Appeal, the user ID, the text they wrote and the staff decision are saved for that server, so staff can answer and so one person cannot send many appeals.</li>
-<li><strong>Activity log and warnings:</strong> a short line for each command, moderation action, automod action and dashboard change (who, what, when). Message text is never saved here. Lines older than 30 days are deleted. Automod warnings are kept for a few minutes to count strikes.</li>
+<li><strong>Activity log and warnings:</strong> a short line for each command, moderation action, automod action and dashboard change (who, what, when). Message text is never saved here. Lines are deleted after 30 days (90 days on Premium servers). On Premium servers the dashboard also keeps an audit trail of who changed which setting. Automod warnings are kept for a few minutes to count strikes.</li>
 <li><strong>Premium and error codes:</strong> for a Premium server we keep the server ID, the end date and who gave it. For an error we keep a short code, the command name, the server and user IDs and the technical error text for the last 300 errors.</li>
 <li><strong>Health check:</strong> the time the bot last checked the server and a short code of the problems it found, so the server owner is not messaged twice for the same problem.</li>
 <li><strong>Sticky messages:</strong> the text an admin sets and the channel ID.</li>
+<li><strong>Counts and dates:</strong> how many messages you sent per day and per channel (a number only, never the text), your birthday if you added it, who invited you and when you joined, and temporary roles with their end time.</li>
 <li><strong>Leveling:</strong> user ID, XP and level per server, plus level reward roles set by admins.</li>
 <li><strong>Economy:</strong> user ID, coin balance, the time of the last <code>/daily</code> and <code>/work</code>, and owned shop items per server.</li>
 <li><strong>Warnings, moderation cases and temporary bans:</strong> user IDs, the moderator's ID, the action, the reason and the time (this powers the mod history).</li>
@@ -61,12 +62,19 @@
 <h2>How long we keep it</h2>
 <ul>
 <li>When the bot is removed from a server, that server's stored data is deleted.</li>
-<li>You can ask us to delete your personal data (levels, coins, warnings, inventory, giveaway entries, reminders, suggestions) at any time. Email <a data-email href="#">us</a> with your Discord user ID and, if you want it limited to one server, that server's ID.</li>
+<li><strong>Delete it yourself:</strong> run <code>/about</code> and press <b>My data / Privacy</b>. You see what is stored about you and can delete levels, coins, items, message counts, birthday, AFK, reminders, suggestions, giveaway entries, votes and invite tracking in every server. Warnings, moderation cases, bans, appeals and tickets are kept because servers need them for safety; ask us if you want those looked at.</li>
+<li>Or ask us to delete your personal data at any time. Email <a data-email href="#">us</a> with your Discord user ID and, if you want it limited to one server, that server's ID.</li>
 <li>Server admins can also remove many things themselves, for example with <code>/unwarn</code>, <code>/setup clear</code> and <code>/autoresponder remove</code>.</li>
 </ul>
 
 <h2>Children</h2>
-<p>Discord requires users to be at least 13 (or the minimum age in their country). The bot is not meant for anyone younger and we do not knowingly collect their data.</p>
+<p>Discord requires users to be at least 13 (or the minimum age in their country). The bot is not meant for anyone younger and we do not knowingly collect their data. We only save what a feature needs, we do not track children, show them ads or sell their data. If you are under 18 and live in India, ask a parent or guardian before using features that save data about you, and use <b>My data / Privacy</b> or email us to remove it. A parent can also write to us to have a child's data deleted.</p>
+
+<h2>Your rights</h2>
+<p>You can ask what we keep about you, ask us to correct or delete it, withdraw your consent by removing the bot or deleting your data, and complain to us if something is wrong. We answer as fast as we can, usually within a few days. If you are in India, this follows the Digital Personal Data Protection Act. If we are not able to solve it, you may also complain to the Data Protection Board of India.</p>
+
+<h2>If something goes wrong</h2>
+<p>If we find that personal data was exposed, we will fix the cause first, then tell the affected server owners and the Data Protection Board as the law requires, saying what happened and what to do.</p>
 
 <h2>Security</h2>
 <p>The database is stored on the hosting provider's servers and is not publicly accessible. No system is perfectly secure, so we cannot promise absolute security.</p>
