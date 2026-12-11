@@ -34,7 +34,7 @@
   const nav = [['index.html#features', 'Features'], ['commands.html', 'Commands'], ['index.html#dashboard', 'Dashboard'], ['guide.html', 'Guide'], ['changelog.html', 'Changelog'], ['index.html#faq', 'FAQ']];
   const hdr = $('#site-header');
   if (hdr) hdr.outerHTML = `<header class="site-header"><div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/favicon.png" alt="" width="38" height="38"><span>${B.name}</span></a>
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="38" height="38"><span>${B.name}</span></a>
     <nav class="main" id="nav">${nav.map(([h, t]) => `<a href="${h}" class="${h === page ? 'active' : ''}">${t}</a>`).join('')}</nav>
     <a class="btn btn-primary" href="${invite}" ${invite === '#' ? '' : 'target="_blank" rel="noopener"'}>${icon('plus')} Add to Discord</a>
     <button class="menu-btn" id="menu" aria-label="Menu">☰</button></div></header>`;
