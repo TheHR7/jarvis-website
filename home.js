@@ -11,10 +11,6 @@
     $$('.rv').forEach((e) => io.observe(e));
   }
   addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', reveal); reveal(); setTimeout(reveal, 400);
-  /* counters */
-  const run = (el) => { const to = +el.dataset.to; if (reduce) { el.textContent = to; return; } const t0 = performance.now(); (function f(t) { const k = Math.min(1, (t - t0) / 1200); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); })(t0); };
-  const cio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { run(e.target); cio.unobserve(e.target); } }));
-  $$('[data-to]').forEach((e) => cio.observe(e));
   /* marquee */
   const names = ['Antinuke', 'Automod', 'Tickets', 'Music', 'AI chat', 'Levels', 'Giveaways', 'Role panels', 'Economy', 'Welcome cards', 'Backups', 'Ban appeals', 'Anti-scam', 'Invite tracker', 'Voice rooms', 'Starboard', 'Web dashboard', 'Hinglish'];
   const m = $('#marq'); if (m) { const h = names.map((n) => `<span>${n}</span>`).join(''); m.innerHTML = h + h; }

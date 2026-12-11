@@ -40,8 +40,8 @@
     <button class="menu-btn" id="menu" aria-label="Menu">☰</button></div></header>`;
   const ftr = $('#site-footer');
   if (ftr) ftr.outerHTML = `<footer class="site-footer"><div class="wrap"><div class="links">
-    <a href="index.html">Home</a><a href="commands.html">Commands</a><a href="guide.html">Guide</a><a href="changelog.html">Changelog</a><a href="status.html">Status</a><a href="https://jarvis-dashboard-official.vercel.app" target="_blank" rel="noopener">Dashboard</a><a href="ai-key.html">AI key</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
-    ${B.supportServer ? `<a href="${B.supportServer}" target="_blank" rel="noopener">Support server</a>` : ''}</div>
+    <a href="index.html">Home</a><a href="commands.html">Commands</a><a href="guide.html">Guide</a><a href="changelog.html">Changelog</a><a href="status.html">Status</a><a href="https://jarvis-dashboard-official.vercel.app" target="_blank" rel="noopener">Dashboard</a><a href="ai-key.html">AI key</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>
+    ${B.supportServer ? `<a href="${B.supportServer}" target="_blank" rel="noopener">Support server</a>` : ''}${B.contactEmail ? `<a href="mailto:${B.contactEmail}">Contact</a>` : ''}</div>
     <p class="legal">&copy; ${new Date().getFullYear()} ${B.name}. Not affiliated with or endorsed by Discord Inc.</p></div></footer>`;
   document.addEventListener('click', (e) => { if (e.target.id === 'menu') $('#nav').classList.toggle('open'); else if (e.target.closest('#nav a')) $('#nav')?.classList.remove('open'); });
 

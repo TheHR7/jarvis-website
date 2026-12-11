@@ -996,12 +996,100 @@ window.FEATURES = [
   "id": "interact",
   "name": "Anime reactions",
   "icon": "star",
-  "blurb": "Anime GIF reactions like kiss, hug, pat and love. Use /interact or type .kiss @someone.",
+  "blurb": "Anime GIF reactions like kiss, hug, pat, love, nuzzle and about 85 more. Use /interact or type !kiss @someone.",
   "commands": [
    {
     "c": "/interact",
     "a": "action, user?",
-    "d": "Send an anime reaction GIF: kiss, hug, pat, love, slap and 40 more"
+    "d": "Send an anime reaction GIF: kiss, hug, pat, love, slap and 80 more"
+   }
+  ]
+ },
+ {
+  "id": "funtoys",
+  "name": "Fun toys",
+  "icon": "star",
+  "blurb": "Text and picture toys that work with the prefix (for example !reverse hello or !jail @user). Servers can change the prefix, ! is the default. Reply to a message or attach a picture to use it.",
+  "commands": [
+   {
+    "c": "!reverse",
+    "a": "text",
+    "d": "Write your text backwards"
+   },
+   {
+    "c": "!mock",
+    "a": "text",
+    "d": "tExT lIkE tHiS"
+   },
+   {
+    "c": "!doublestruck",
+    "a": "text",
+    "d": "Write in 𝔻𝕠𝕦𝕓𝕝𝕖-𝕤𝕥𝕣𝕦𝕔𝕜 letters"
+   },
+   {
+    "c": "!morse",
+    "a": "text",
+    "d": "Turn text into Morse code"
+   },
+   {
+    "c": "!emojipasta",
+    "a": "text",
+    "d": "Sprinkle emoji over your text"
+   },
+   {
+    "c": "!truth",
+    "a": "",
+    "d": "A truth question for the group"
+   },
+   {
+    "c": "!dare",
+    "a": "",
+    "d": "A fun dare for the group"
+   },
+   {
+    "c": "!jail",
+    "a": "@user?",
+    "d": "Put someone (or a picture) behind bars"
+   },
+   {
+    "c": "!blur",
+    "a": "@user?",
+    "d": "Blur a profile picture or image"
+   },
+   {
+    "c": "!invert",
+    "a": "@user?",
+    "d": "Invert the colours"
+   },
+   {
+    "c": "!greyscale",
+    "a": "@user?",
+    "d": "Make it black and white"
+   },
+   {
+    "c": "!rainbow",
+    "a": "@user?",
+    "d": "Shift the colours"
+   },
+   {
+    "c": "!sepia",
+    "a": "@user?",
+    "d": "Old photo look"
+   },
+   {
+    "c": "!pixelate",
+    "a": "@user?",
+    "d": "Turn it into big pixels"
+   },
+   {
+    "c": "!mirror",
+    "a": "@user?",
+    "d": "Flip left to right"
+   },
+   {
+    "c": "!upsidedown",
+    "a": "@user?",
+    "d": "Flip top to bottom"
    }
   ]
  },
