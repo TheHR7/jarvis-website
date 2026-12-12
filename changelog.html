@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Outfit:wght@300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://about-jarvis.kdns.fr/changelog.html">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="fx.css">
 </head>
 <body>
 <div id="site-header"></div>
@@ -21,6 +21,8 @@
 <p>What changed in JARVIS, newest first. If something here does not work for you, tell us in the support server.</p>
 <h2 id="v6.2.0">6.2.0 <span class="tag">Update</span></h2>
 <ul>
+<li><b>New family tree picture:</b> <code>/family tree</code> now draws a proper tree on a blue card with round pictures. It shows grandparents, parents, <b>siblings</b>, partners, children and grandchildren, with pink pills for marriage and blue pills for siblings.</li>
+<li><b>Website:</b> a live <b>Simulate a raid</b> button, smoother scroll effects and card tilt on every page.</li>
 <li><b>Bug fixes:</b> many anime reactions (hug, wave, dance and more) failed with an error in some cases. They all work again.</li>
 <li><b>Status page:</b> downtime caused by a bug fix can now be marked as a <b>fixed bug</b>. It is not counted as an outage.</li>
 <li><b>Family:</b> the new <code>/family</code> lets members marry, adopt and see their <b>family tree as a picture</b>. Both people must press Accept, nobody can be forced, and anyone can turn it off for themselves with <code>/family optout</code>. It also works with the prefix (<code>!marry @user</code>, <code>!adopt @user</code>, <code>!family</code>). Admins can switch it off for a server on the dashboard. It is part of <b>My data / Privacy</b>, so you can see and delete it. To make room for it, <code>/ship</code> became a prefix command: <code>!ship @a @b</code>.</li>
@@ -259,5 +261,5 @@
 </main>
 </main>
 <div id="site-footer"></div>
-<script src="config.js"></script><script src="data.js"></script><script src="site.js"></script>
+<script src="config.js"></script><script src="data.js"></script><script src="site.js"></script><script src="fx.js"></script>
 </body></html>

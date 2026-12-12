@@ -1,0 +1,11 @@
+/* Inner pages: scroll progress, heading word reveal, 3D scroll reveal, card tilt. Plain CSS/JS, no libraries. */
+.fx-bar{position:fixed;left:0;top:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,#38c9ff,#5b8cff,#9b6cff);box-shadow:0 0 12px rgba(91,140,255,.6)}
+.wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+.wd>span{display:inline-block;transform:translateY(110%);transition:transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*45ms)}
+.fx-h.go .wd>span{transform:none}
+.fx-r{opacity:0;transform:perspective(900px) translateY(26px) rotateX(9deg);transform-origin:50% 100%;transition:opacity .8s cubic-bezier(.2,.8,.2,1) var(--d,0s),transform .8s cubic-bezier(.2,.8,.2,1) var(--d,0s)}
+.fx-r.fx-in{opacity:1;transform:none}
+.card,.stcard{transform-style:preserve-3d;will-change:transform}
+.fx-glow{position:fixed;left:0;top:0;width:380px;height:380px;margin:-190px 0 0 -190px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(70,130,255,.12),transparent 65%);opacity:0;transition:opacity .4s}
+.fx-glow.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.wd>span{transform:none;transition:none}.fx-r{opacity:1;transform:none;transition:none}.fx-glow{display:none}}

@@ -31,6 +31,7 @@
     <div class="cta">
       <a class="btn btn-primary big" data-invite href="#">Add to Discord</a>
       <a class="btn btn-ghost big" href="https://jarvis-dashboard-official.vercel.app" target="_blank" rel="noopener">Try the dashboard demo</a>
+      <button class="btn btn-ghost raidbtn" id="raid" type="button">🛡️ Simulate a raid</button>
     </div>
     <div class="trust"><span>✓ No Administrator needed</span><span>✓ No ads</span><span>✓ Dashboard + Hinglish</span></div>
   </div>
@@ -38,7 +39,7 @@
     <div class="frame main"><div class="frame-bar"><i></i><i></i><i></i><span>dashboard</span></div><img src="assets/shot-dashboard.webp" alt="JARVIS dashboard overview (demo data)" width="1400" height="885" fetchpriority="high"></div>
     <div class="float f1"><div class="emb"><img src="assets/card-rank.webp" alt="Rank card" width="934" height="282"></div></div>
     <div class="float f2"><div class="emb"><img src="assets/card-welcome.webp" alt="Welcome card" width="960" height="320"></div></div>
-    <div class="float chip c1">🛡️ Raid blocked in 0.4 s</div>
+    <div class="float chip c1" id="blk">🛡️ Raid blocked in 0.4 s</div>
     <div class="float chip c2">🎫 Ticket #0042 opened</div>
   </div>
 </div></section>
@@ -83,8 +84,8 @@
     <p>You choose the limits and the punishment. If someone crosses them, JARVIS acts first and puts back what was deleted.</p>
     <ul class="ticks"><li>9 antinuke protections and a trusted list</li><li>Automod for spam, invites, caps, mentions and scam links</li><li>Warnings that climb from timeout to kick to ban</li><li>Ban appeals with a button in the DM</li></ul>
   </div>
-  <div class="dc feed rv" aria-label="Example protection log">
-    <div class="dc-bar">#mod-log <span>example</span></div>
+  <div class="dc feed rv" id="feed" aria-label="Example protection log">
+    <div class="dc-bar">#mod-log <span>example</span><button class="runraid" id="raid2" type="button">Run a live raid</button></div>
     <div class="row"><b class="ok">BLOCKED</b><span>Mass channel delete by <u>nuker#0001</u>. Punished in 0.4 s, 7 channels restored.</span></div>
     <div class="row"><b class="warn">AUTOMOD</b><span>Scam link removed from <u>#general</u>. User timed out for 10 minutes.</span></div>
     <div class="row"><b class="ok">BLOCKED</b><span>Unknown bot added. Kicked and the adder lost the role.</span></div>
