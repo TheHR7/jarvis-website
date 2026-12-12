@@ -46,9 +46,9 @@ window.addEventListener('load',function(){
     var b=$('stbars'),l=$('stleg');b.textContent='';
     if(!h||!h.days){l.textContent='History will show here after the bot has run for a day.';return}
     h.days.forEach(function(x){var i=document.createElement('i');var u=x.up;
-      i.className=u===null?'none':u>=99.9?(x.planned>0?'upd':''):u>=98?'mid':'low';
-      i.title=x.d+': '+(u===null?'no data':u+'% online')+(x.planned>0?' (+'+x.planned+' min planned update)':'');b.appendChild(i)});
-    l.textContent=(h.avg!==null?h.avg+'% online in the last 30 days. ':'')+'Blue line = planned update (not counted).';
+      i.className=u===null?'none':u>=99.9?((x.planned>0||x.fixed>0)?'upd':''):u>=98?'mid':'low';
+      i.title=x.d+': '+(u===null?'no data':u+'% online')+(x.planned>0?' (+'+x.planned+' min planned update)':'')+(x.fixed>0?' (+'+x.fixed+' min fixed bug)':'');b.appendChild(i)});
+    l.textContent=(h.avg!==null?h.avg+'% online in the last 30 days. ':'')+'Blue line = planned update or fixed bug (not counted).';
   }
   function show(ok,sub,data){
     $('stdot').className='stdot '+(ok===true?'on':ok===false?'off':'');
