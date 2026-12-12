@@ -902,6 +902,59 @@ window.FEATURES = [
   ]
  },
  {
+  "id": "family",
+  "name": "Family",
+  "icon": "users",
+  "blurb": "A fun roleplay profile: marry, adopt and see your family tree as a picture. Both people must agree, and anyone can turn it off for themselves. Works with the prefix too (!marry @user, !adopt @user, !family).",
+  "commands": [
+   {
+    "c": "/family marry",
+    "a": "user",
+    "d": "Propose to someone"
+   },
+   {
+    "c": "/family adopt",
+    "a": "user",
+    "d": "Ask someone to become your child"
+   },
+   {
+    "c": "/family divorce",
+    "a": "user?",
+    "d": "End a marriage"
+   },
+   {
+    "c": "/family disown",
+    "a": "user",
+    "d": "Remove a child from your family"
+   },
+   {
+    "c": "/family runaway",
+    "a": "user?",
+    "d": "Leave a parent"
+   },
+   {
+    "c": "/family tree",
+    "a": "user?",
+    "d": "Show a family tree picture"
+   },
+   {
+    "c": "/family manage",
+    "a": "",
+    "d": "See your family and manage it with buttons"
+   },
+   {
+    "c": "/family optout",
+    "a": "",
+    "d": "Nobody can propose to you or adopt you"
+   },
+   {
+    "c": "/family optin",
+    "a": "",
+    "d": "Turn family back on"
+   }
+  ]
+ },
+ {
   "id": "birthday",
   "name": "Birthdays",
   "icon": "gift",
@@ -921,6 +974,11 @@ window.FEATURES = [
     "c": "/birthday show",
     "a": "user?",
     "d": "Show someone's birthday"
+   },
+   {
+    "c": "/birthday panel",
+    "a": "channel?, title?, text?, image?",
+    "d": "Post a Set My Birthday button panel (admin)"
    },
    {
     "c": "/birthday list",
@@ -996,7 +1054,7 @@ window.FEATURES = [
   "id": "interact",
   "name": "Anime reactions",
   "icon": "star",
-  "blurb": "Anime GIF reactions like kiss, hug, pat, love, nuzzle and about 85 more. Use /interact or type !kiss @someone.",
+  "blurb": "Anime GIF reactions like kiss, hug, pat, love, nuzzle and about 85 more. Use /interact (leave the action empty for the full list) or type !kiss @someone.",
   "commands": [
    {
     "c": "/interact",
@@ -1090,7 +1148,17 @@ window.FEATURES = [
     "c": "!upsidedown",
     "a": "@user?",
     "d": "Flip top to bottom"
-   }
+   },
+   {"c": "!rate", "a": "thing", "d": "Rate anything out of 10"},
+   {"c": "!roast", "a": "@user", "d": "A light roast (!roast off to opt out)"},
+   {"c": "!compliment", "a": "@user", "d": "Say something nice"},
+   {"c": "!wyr", "a": "a | b?", "d": "Would you rather, with vote buttons"},
+   {"c": "!nhie", "a": "", "d": "Never have I ever, with vote buttons"},
+   {"c": "!quote", "a": "(reply)", "d": "Turn a message into a quote card"},
+   {"c": "!connect4", "a": "@user", "d": "Connect 4 with buttons"},
+   {"c": "!tictactoe", "a": "@user", "d": "Tic-tac-toe"},
+   {"c": "!reactstats", "a": "@user?", "d": "Who hugged, slapped or patted whom"},
+   {"c": "!fun", "a": "", "d": "The full list of reactions and toys, with tabs"}
   ]
  },
  {
@@ -1543,9 +1611,9 @@ window.FEATURES = [
     "d": "Try to steal coins from someone (risky!)"
    },
    {
-    "c": "/ship",
+    "c": "!ship",
     "a": "first, second?",
-    "d": "How well do two people match?"
+    "d": "How well do two people match? (prefix command)"
    }
   ]
  }

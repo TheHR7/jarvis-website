@@ -19,6 +19,12 @@
 <main class="wrap doc">
 <h1>Changelog</h1>
 <p>What changed in JARVIS, newest first. If something here does not work for you, tell us in the support server.</p>
+<h2 id="v6.2.0">6.2.0 <span class="tag">Update</span></h2>
+<ul>
+<li><b>Family:</b> the new <code>/family</code> lets members marry, adopt and see their <b>family tree as a picture</b>. Both people must press Accept, nobody can be forced, and anyone can turn it off for themselves with <code>/family optout</code>. It also works with the prefix (<code>!marry @user</code>, <code>!adopt @user</code>, <code>!family</code>). Admins can switch it off for a server on the dashboard. It is part of <b>My data / Privacy</b>, so you can see and delete it. To make room for it, <code>/ship</code> became a prefix command: <code>!ship @a @b</code>.</li>
+<li><b>Birthday panel:</b> <code>/birthday panel</code> (or the dashboard Birthdays page) posts a panel where members press <b>Set My Birthday</b> and type their birthday in a small form. Add your own title, text and picture.</li>
+<li><b>Safer nuke alerts:</b> the server owner still gets a message. If their DMs are closed, the bot now leaves a note in the log channel so the alert is not lost.</li>
+</ul>
 <h2 id="v6.1.0">6.1.0 <span class="tag">Update</span></h2>
 <ul>
 <li><b>Protection from outside-app spam:</b> raiders can use an app from their own account to flood any server. JARVIS now removes that flood, ignores the app for 10 minutes and, if it continues, turns off "Use External Apps" for @everyone. It is on by default and free. You can switch it in Automod. Apps you added yourself are never touched.</li>
@@ -26,6 +32,9 @@
 <li><b>New templates:</b> an <b>Aesthetic Café</b> server template, three new AI templates (Aesthetic, Music, Coding) and nicer emoji in all the older server templates.</li>
 <li><b>Your data:</b> press <b>My data / Privacy</b> under <code>/about</code> to see what JARVIS keeps about you and delete it in one click.</li>
 <li><b>More reactions and fun toys:</b> new anime reactions (nuzzle, shout, stop, brofist and more, now about 90 in total) and new prefix toys (default prefix <code>!</code>): <code>!reverse</code>, <code>!mock</code>, <code>!morse</code>, <code>!doublestruck</code>, <code>!emojipasta</code>, <code>!truth</code>, <code>!dare</code> and picture effects like <code>!jail</code>, <code>!blur</code>, <code>!invert</code>, <code>!greyscale</code>, <code>!rainbow</code>, <code>!sepia</code>, <code>!pixelate</code>.</li>
+<li><b>AI with two keys:</b> add a backup key with <code>/ai key slot:Key 2 (backup)</code> (Groq and Gemini both work, or two of the same). They take turns, so you get double the free limit, and if one stops the other keeps answering.</li>
+<li><b>AI remembers better:</b> the personality and the facts you taught are repeated to the AI on every message, and old chat is cleared when you change them, so it does not slip back to a plain voice.</li>
+<li><b>More fun:</b> <code>!rate</code>, <code>!roast</code>, <code>!compliment</code>, <code>!wyr</code>, <code>!nhie</code>, <code>!quote</code>, <code>!connect4</code>, <code>!reactstats</code> and <code>!fun</code> (the full list). <code>/interact</code> with no action shows the list too. Servers can turn off violent and romantic reactions on the dashboard.</li>
 <li><b>Dashboard refresh:</b> a new <b>Refresh channels &amp; roles</b> button. Made a new channel or role in Discord? Press it and it shows up in the lists, and your unsaved changes stay.</li>
 <li><b>Help:</b> Premium servers get a cleaner <code>/help</code> without the invite button.</li>
 <li><b>Legal pages:</b> Terms and Privacy now cover Indian rules (DPDP Act, online gaming law, complaints, age and Premium).</li>
