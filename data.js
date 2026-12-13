@@ -1446,8 +1446,8 @@ window.FEATURES = [
    },
    {
     "c": "/rolepanel",
-    "a": "title, role1, role2?, role3?, role4?, role5?, role6?, role7?, role8?, role9?, role10?, description?, style?, color?, single?, emoji1?, emoji2?, emoji3?, emoji4?, emoji5?, emoji6?, emoji7?, emoji8?, emoji9?, emoji10?",
-    "d": "Post a panel where members pick their own roles (buttons or dropdown)"
+    "a": "title?, image?",
+    "d": "Build a role panel with a live preview: buttons, dropdown or reactions, emoji, button colours, image"
    },
    {
     "c": "/setup access extraowner",
