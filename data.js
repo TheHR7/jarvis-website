@@ -1446,8 +1446,8 @@ window.FEATURES = [
    },
    {
     "c": "/rolepanel",
-    "a": "title?, image?",
-    "d": "Build a role panel with a live preview: buttons, dropdown or reactions, emoji, button colours, image"
+    "a": "edit?, title?, image?",
+    "d": "Make or edit a role panel with a live preview: buttons, dropdown or reactions, emoji, colours, image"
    },
    {
     "c": "/setup access extraowner",
