@@ -905,7 +905,7 @@ window.FEATURES = [
   "id": "family",
   "name": "Family",
   "icon": "users",
-  "blurb": "A fun roleplay profile: marry, adopt and see your family tree as a picture. Both people must agree, and anyone can turn it off for themselves. Works with the prefix too (!marry @user, !adopt @user, !family).",
+  "blurb": "A fun roleplay profile: marry, adopt, add brothers and sisters, and see your family tree as a picture that grows when your children marry and have kids. The names of grandparents, uncles, aunts and cousins are listed under the picture. Both people must agree, and anyone can turn it off for themselves. Set yourself as Brother or Sister and the sibling lines in the tree get colours (brothers blue, sisters purple, brother and sister teal). Works with the prefix too (!marry @user, !adopt @user, !sibling @user, !gender sister, !family stats).",
   "commands": [
    {
     "c": "/family marry",
@@ -916,6 +916,11 @@ window.FEATURES = [
     "c": "/family adopt",
     "a": "user",
     "d": "Ask someone to become your child"
+   },
+   {
+    "c": "/family sibling",
+    "a": "user",
+    "d": "Ask someone to become your brother or sister"
    },
    {
     "c": "/family divorce",
@@ -941,6 +946,16 @@ window.FEATURES = [
     "c": "/family manage",
     "a": "",
     "d": "See your family and manage it with buttons"
+   },
+   {
+    "c": "/family stats",
+    "a": "",
+    "d": "Your family numbers and how many families JARVIS has"
+   },
+   {
+    "c": "/family gender",
+    "a": "choice?",
+    "d": "Set yourself as Brother or Sister (only you can change yours)"
    },
    {
     "c": "/family optout",
@@ -1059,7 +1074,7 @@ window.FEATURES = [
    {
     "c": "/interact",
     "a": "action, user?",
-    "d": "Send an anime reaction GIF: kiss, hug, pat, love, slap and 80 more"
+    "d": "Send an anime reaction GIF: kiss, hug, pat, love, slap and 85 more"
    }
   ]
  },
@@ -1103,6 +1118,11 @@ window.FEATURES = [
     "c": "!dare",
     "a": "",
     "d": "A fun dare for the group"
+   },
+   {
+    "c": "!wanted",
+    "a": "@user?",
+    "d": "Make a funny WANTED poster with a reward (old paper look)"
    },
    {
     "c": "!jail",
