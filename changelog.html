@@ -9,8 +9,6 @@
 <meta property="og:title" content="Changelog | JARVIS"><meta property="og:description" content="What is new in JARVIS: every update, newest first."><meta property="og:image" content="https://about-jarvis.kdns.fr/assets/og-v6.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="JARVIS, the all-in-one Discord bot"><meta property="og:site_name" content="JARVIS"><meta property="og:url" content="https://about-jarvis.kdns.fr/changelog.html"><meta name="twitter:image" content="https://about-jarvis.kdns.fr/assets/og-v6.jpg"><meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Outfit:wght@300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://about-jarvis.kdns.fr/changelog.html">
 <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="fx.css">
 </head>
@@ -19,6 +17,14 @@
 <main class="wrap doc">
 <h1>Changelog</h1>
 <p>What changed in JARVIS, newest first. If something here does not work for you, tell us in the support server.</p>
+<h2 id="v6.3.1">6.3.1 <span class="tag">Update</span></h2>
+<ul>
+<li><b>Playlists start faster:</b> for a playlist link JARVIS now asks for the song list and the first song's sound at the same time, so the first song starts sooner. Background lookups also use less CPU, so the song that is playing is less likely to stutter.</li>
+<li><b>Commands without a prefix (Premium):</b> a server owner can switch this on in the dashboard (Premium page). Members can then write safe commands like <code>play song name</code>, <code>skip</code> or <code>rank</code> without the prefix. Moderation commands always need the prefix or <code>/</code>.</li>
+<li><b><code>/emoji duplicates</code>:</b> finds emojis that have the exact same picture and, with <code>delete:True</code>, removes the extra copies (the oldest of each is kept).</li>
+<li><b>Dashboard:</b> the "server invite link" box on the Premium page was removed (the supporters list now shows only the server name).</li>
+<li><b>Website and dashboard:</b> new About us and Contact pages (with a Grievance contact), a list of every cookie and third-party item in the Privacy Policy, and a Reject/Accept choice for Google Fonts on the website and the dashboard. The dashboard login page now links to the Privacy Policy, Terms and Contact. Unprovable numbers (like "0.4 s") were removed.</li>
+</ul>
 <h2 id="v6.3.0">6.3.0 <span class="tag">Update</span></h2>
 <ul>
 <li><b>Music: the first song plays first, the rest loads quietly.</b> JARVIS joins the voice channel while it searches, starts your first song at once and loads a playlist in the background. The next 2 songs are prepared right away, so <code>/skip</code> is almost instant.</li>

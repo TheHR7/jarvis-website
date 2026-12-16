@@ -31,12 +31,12 @@
   const what = ['Mass ban attempt', 'Channel delete', 'Webhook spam', 'Unknown bot added', 'Invite spam', 'Scam link posted'];
   const pick = (a) => a[Math.random() * a.length | 0];
   const chip = $('#blk'); let total = 0;
-  const label = () => { if (chip) { chip.textContent = '🛡️ ' + (total ? total + ' raiders blocked' : 'Raid blocked in 0.4 s'); chip.classList.remove('pulse'); void chip.offsetWidth; chip.classList.add('pulse'); } };
+  const label = () => { if (chip) { chip.textContent = '🛡️ ' + (total ? total + ' raiders blocked' : 'Raid blocked'); chip.classList.remove('pulse'); void chip.offsetWidth; chip.classList.add('pulse'); } };
   const feed = $('#feed');
   const addRow = () => {
     if (!feed) return; const row = document.createElement('div'); row.className = 'row new';
     row.innerHTML = '<b class="ok">BLOCKED</b><span></span>';
-    row.lastChild.innerHTML = `${pick(what)} by <u>${pick(who)}</u>. Punished in ${(0.2 + Math.random() * 0.5).toFixed(1)} s.`;
+    row.lastChild.innerHTML = `${pick(what)} by <u>${pick(who)}</u>. Punished (example).`;
     const first = $('.row', feed); feed.insertBefore(row, first);
     const rows = $$('.row', feed); while (rows.length > 7) feed.removeChild(rows.pop());
   };

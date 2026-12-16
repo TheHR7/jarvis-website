@@ -10,7 +10,11 @@ window.BOT = {
   supportServer: 'https://discord.gg/fyHJKjGRw4',
   // Email for questions and data-deletion requests (shown in the privacy policy)
   contactEmail: 'businesswiththehr@gmail.com',
-  lastUpdated: 'December 15, 2026',
+  // ---- Who runs the bot (shown in the footer, Contact and Privacy Policy) ----
+  operator: 'the_hr',
+  operatorNote: 'the_hr (Discord username), owner of JARVIS',
+  grievance: { name: 'the_hr', designation: 'Owner', email: 'businesswiththehr@gmail.com' },
+  lastUpdated: 'December 16, 2026',
   // Your real numbers (optional). Leave 0 to hide the server counter.
   servers: 0,
   // Live status page reads this link (your Vercel dashboard address + /api/status).

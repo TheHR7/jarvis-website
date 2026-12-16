@@ -302,3 +302,11 @@ body::before{content:"";position:fixed;left:-10%;right:-10%;top:-12%;height:560p
 @media(prefers-reduced-motion:reduce){.strip-in,.aur,.fl{animation:none}}
 
 .doc table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.95rem}.doc th,.doc td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.1);vertical-align:top}.doc th{opacity:.7;font-weight:500}.doc ul,.doc ol{padding-left:22px;line-height:1.7}
+
+/* consent banner and footer business details */
+#cookie-banner{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(760px,calc(100vw - 24px));z-index:200;display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:16px 18px;border-radius:16px;background:#0b1630;border:1px solid var(--line-strong,#2b4c8c);box-shadow:0 18px 60px #000b;font-size:14.5px;line-height:1.5}
+#cookie-banner p{margin:0;flex:1 1 320px;color:var(--text)}
+#cookie-banner a{color:#8cc7ff;text-decoration:underline}
+#cookie-banner .cb-btns{display:flex;gap:10px}
+#cookie-banner .btn{padding:10px 20px;font-size:14px;cursor:pointer}
+.site-footer .biz{line-height:1.6;margin-top:14px}

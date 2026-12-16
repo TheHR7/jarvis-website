@@ -1256,6 +1256,11 @@ window.FEATURES = [
     "d": "All emojis of this server"
    },
    {
+    "c": "/emoji duplicates",
+    "a": "delete?",
+    "d": "Find emojis that have the exact same picture, and delete the extra copies"
+   },
+   {
     "c": "/emoji remove",
     "a": "emoji",
     "d": "Delete an emoji of this server"

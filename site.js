@@ -29,6 +29,30 @@
   const invite = B.inviteUrl || (/^\d{15,25}$/.test(B.clientId || '')
     ? `https://discord.com/oauth2/authorize?client_id=${B.clientId}&scope=bot%20applications.commands&permissions=1394676722935` : '#');
 
+  const esc = (x) => String(x).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+
+  /* ---------- cookie and third-party consent ----------
+     The site has no analytics, no ads and no tracking cookies. The only optional third-party request is Google Fonts
+     (it sends the visitor's IP address to Google). It loads only after the visitor presses Accept. */
+  const CKEY = 'jarvis_site_consent_v1';
+  const getConsent = () => { try { return localStorage.getItem(CKEY); } catch { return null; } };
+  const setConsent = (v) => { try { localStorage.setItem(CKEY, v); } catch { /* choice just will not be remembered */ } };
+  function loadFonts() {
+    if (document.getElementById('gf-fonts')) return;
+    const l = document.createElement('link'); l.id = 'gf-fonts'; l.rel = 'stylesheet';
+    l.href = 'https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Outfit:wght@300..600&family=JetBrains+Mono:wght@400;500&display=swap';
+    document.head.appendChild(l);
+  }
+  function showBanner() {
+    document.getElementById('cookie-banner')?.remove();
+    const b = document.createElement('div'); b.id = 'cookie-banner'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Cookie and privacy choices');
+    b.innerHTML = '<p><b>Your privacy choice.</b> This website uses <b>no analytics, no ads and no tracking cookies</b>. If you press Accept, we load the fonts from Google Fonts, which sends your IP address to Google. If you press Reject, the site uses your device fonts. We remember your choice on your device only. <a href="privacy.html#cookies">Details</a></p><div class="cb-btns"><button type="button" class="btn btn-ghost" data-c="reject">Reject</button><button type="button" class="btn btn-primary" data-c="accept">Accept</button></div>';
+    b.addEventListener('click', (e) => { const v = e.target.closest('[data-c]')?.dataset.c; if (!v) return; setConsent(v); if (v === 'accept') loadFonts(); b.remove(); });
+    document.body.appendChild(b);
+  }
+  if (getConsent() === 'accept') loadFonts(); else if (!getConsent()) showBanner();
+  document.addEventListener('click', (e) => { if (e.target.id === 'cookie-open') { e.preventDefault(); showBanner(); } });
+
   /* ---------- shared header / footer ---------- */
   const page = location.pathname.split('/').pop() || 'index.html';
   const nav = [['index.html#features', 'Features'], ['commands.html', 'Commands'], ['index.html#dashboard', 'Dashboard'], ['guide.html', 'Guide'], ['changelog.html', 'Changelog'], ['index.html#faq', 'FAQ']];
@@ -40,11 +64,18 @@
     <button class="menu-btn" id="menu" aria-label="Menu">☰</button></div></header>`;
   const ftr = $('#site-footer');
   if (ftr) ftr.outerHTML = `<footer class="site-footer"><div class="wrap"><div class="links">
-    <a href="index.html">Home</a><a href="commands.html">Commands</a><a href="guide.html">Guide</a><a href="changelog.html">Changelog</a><a href="status.html">Status</a><a href="https://jarvis-dashboard-official.vercel.app" target="_blank" rel="noopener">Dashboard</a><a href="ai-key.html">AI key</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>
-    ${B.supportServer ? `<a href="${B.supportServer}" target="_blank" rel="noopener">Support server</a>` : ''}${B.contactEmail ? `<a href="mailto:${B.contactEmail}">Contact</a>` : ''}</div>
+    <a href="index.html">Home</a><a href="about.html">About us</a><a href="commands.html">Commands</a><a href="guide.html">Guide</a><a href="changelog.html">Changelog</a><a href="status.html">Status</a><a href="https://jarvis-dashboard-official.vercel.app" target="_blank" rel="noopener">Dashboard</a><a href="ai-key.html">AI key</a>
+    <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="contact.html">Contact us</a>
+    ${B.supportServer ? `<a href="${B.supportServer}" target="_blank" rel="noopener">Support server</a>` : ''}<a href="#" id="cookie-open">Cookie settings</a></div>
+    <p class="legal biz">Run by <b>${esc(B.operator || '')}</b> (Discord). Contact: ${B.contactEmail ? `<a href="mailto:${B.contactEmail}">${B.contactEmail}</a>` : ''} or the <a href="${B.supportServer}" target="_blank" rel="noopener">support server</a>.</p>
     <p class="legal">&copy; ${new Date().getFullYear()} ${B.name}. Not affiliated with or endorsed by Discord Inc.</p></div></footer>`;
   document.addEventListener('click', (e) => { if (e.target.id === 'menu') $('#nav').classList.toggle('open'); else if (e.target.closest('#nav a')) $('#nav')?.classList.remove('open'); });
 
+  const G = B.grievance || {};
+  $$('[data-operator]').forEach((e) => (e.textContent = B.operatorNote || B.operator || ''));
+  $$('[data-g-name]').forEach((e) => (e.textContent = G.name || ''));
+  $$('[data-g-desig]').forEach((e) => (e.textContent = G.designation || ''));
+  $$('[data-g-email]').forEach((e) => { e.textContent = G.email || B.contactEmail || ''; e.href = `mailto:${G.email || B.contactEmail || ''}`; });
   $$('[data-bot-name]').forEach((e) => (e.textContent = B.name));
   $$('[data-updated]').forEach((e) => (e.textContent = B.lastUpdated));
   $$('[data-invite]').forEach((a) => { a.href = invite; if (invite !== '#') { a.target = '_blank'; a.rel = 'noopener'; } });
