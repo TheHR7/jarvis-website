@@ -14,7 +14,7 @@ window.BOT = {
   operator: 'the_hr',
   operatorNote: 'the_hr (Discord username), owner of JARVIS',
   grievance: { name: 'the_hr', designation: 'Owner', email: 'businesswiththehr@gmail.com' },
-  lastUpdated: 'December 16, 2026',
+  lastUpdated: 'December 17, 2026',
   // Your real numbers (optional). Leave 0 to hide the server counter.
   servers: 0,
   // Live status page reads this link (your Vercel dashboard address + /api/status).

@@ -17,6 +17,16 @@
 <main class="wrap doc">
 <h1>Changelog</h1>
 <p>What changed in JARVIS, newest first. If something here does not work for you, tell us in the support server.</p>
+<h2 id="v6.3.3">6.3.3 <span class="tag">Update</span></h2>
+<ul>
+<li><b>No more freeze every 30 minutes:</b> the automatic database backup used to freeze the bot for about 0.6 seconds (music could stutter). It now runs in a separate thread, so the bot keeps working while it saves.</li>
+</ul>
+<h2 id="v6.3.2">6.3.2 <span class="tag">Update</span></h2>
+<ul>
+<li><b>Better sound:</b> the voice quality is now at least 96 kbps (up to 128 kbps) even in channels with the default low bitrate, and the best audio format of a song is picked when several are equal.</li>
+<li><b>Fewer sound cracks:</b> the bot no longer looks up the next songs in the first seconds of a song, and those lookups run at a lower CPU priority and one at a time with a short rest, so the CPU use stays flat while music plays.</li>
+<li><b>Faster songs:</b> the next 6 songs are prepared in advance (2 at normal speed, the rest quietly). Songs that other servers played already are remembered for a while, so popular songs start almost at once.</li>
+</ul>
 <h2 id="v6.3.1">6.3.1 <span class="tag">Update</span></h2>
 <ul>
 <li><b>Playlists start faster:</b> for a playlist link JARVIS now asks for the song list and the first song's sound at the same time, so the first song starts sooner. Background lookups also use less CPU, so the song that is playing is less likely to stutter.</li>
