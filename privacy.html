@@ -52,7 +52,7 @@
 <li><strong>AI chat.</strong> When someone talks to the bot in the AI channel, mentions it, or uses <code>/ask</code>, that message and a short recent history of that conversation are sent to a third-party AI service to generate a reply. Do not share private information with the AI. Conversations are kept in memory only and are cleared regularly. A server admin can add the server's own AI key (<code>/ai key</code>). That key is stored encrypted in the database, is used only for that server's AI replies, and is deleted with <code>/ai keyremove</code> or when the bot leaves the server.</li>
 <li><strong>Custom status.</strong> If the vanity role is on, the bot reads members' custom status text to check for the admin's chosen text. It is not saved.</li>
 <li><strong>Server logs.</strong> If an admin sets a log channel, the bot posts message edits and deletes there, including the text. That text lives in the admin's own Discord server.</li>
-<li><strong>Music requests.</strong> Song names and links are used to find audio from public sources and are not saved.</li>
+<li><strong>Music requests.</strong> Song names and links are used to find audio from public sources and are not saved. If the bot owner turned on an optional Lavalink music node, that node (a third-party server, run by the owner or by a public provider) receives the server ID, the voice channel ID and the song names or links for the songs it plays. It receives no messages and no user names.</li>
 <li><strong>Audit logs.</strong> If antinuke is on, the bot reads the server's audit log to see who deleted channels, banned members and so on.</li>
 </ul>
 
@@ -60,7 +60,7 @@
 <p>Only to run these features in the server where you used them. We do not sell your information, use it for advertising, or build profiles of people across servers.</p>
 
 <h2>Who it is shared with</h2>
-<p>Nobody, except the services needed to run the bot: Discord, the hosting provider that stores the database, the public streaming sources used to find music, the AI service used for AI chat, and public anime GIF sites (nekos.best, otakugifs, purrbot, waifu.pics) that are asked only for a GIF of a reaction name such as "hug". We do not send them any user, server or message information.</p>
+<p>Nobody, except the services needed to run the bot: Discord, the hosting provider that stores the database, the public streaming sources used to find music, an optional Lavalink music node (see "What the bot reads but does not store"), the AI service used for AI chat, and public anime GIF sites (nekos.best, otakugifs, purrbot, waifu.pics) that are asked only for a GIF of a reaction name such as "hug". We do not send them any user, server or message information.</p>
 
 <h2>How long we keep it</h2>
 <ul>
