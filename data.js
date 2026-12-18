@@ -135,6 +135,11 @@ window.FEATURES = [
     "d": "Should staff also be checked? (default: no, useful for testing)"
    },
    {
+    "c": "/automod native",
+    "a": "rule, enabled, limit?",
+    "d": "Discord's own AutoMod (works even without message reading). Creates or removes a rule"
+   },
+   {
     "c": "/automod spam",
     "a": "enabled",
     "d": "Anti-spam on or off"
@@ -386,7 +391,7 @@ window.FEATURES = [
    {
     "c": "/loop",
     "a": "mode",
-    "d": "Repeat the song or the whole queue"
+    "d": "Repeat the song or the whole queue, or Autoplay: add similar songs when the queue ends"
    },
    {
     "c": "/shuffle",
@@ -404,9 +409,29 @@ window.FEATURES = [
     "d": "Remove a song from the queue"
    },
    {
-    "c": "/move",
+    "c": "/playlist save",
+    "a": "name",
+    "d": "Save the current song and the queue as your own playlist"
+   },
+   {
+    "c": "/playlist play",
+    "a": "name, shuffle?",
+    "d": "Play one of your saved playlists"
+   },
+   {
+    "c": "/playlist list",
+    "a": "",
+    "d": "Show your playlists"
+   },
+   {
+    "c": "/playlist delete",
+    "a": "name",
+    "d": "Delete one of your playlists"
+   },
+   {
+    "c": "!move",
     "a": "from, to",
-    "d": "Move a song to another place in the queue"
+    "d": "Move a song to another place in the queue (prefix only)"
    },
    {
     "c": "/clearqueue",
